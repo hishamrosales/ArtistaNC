@@ -11,8 +11,12 @@
                 Source="dotnet_bot.png"
                 HeightRequest="185"
                 Aspect="AspectFit"
-                SemanticProperties.Description="dot net bot in a submarine number ten hola" />
-
+                SemanticProperties.Description="dot net bot in a submarine number ten hola mundo" />
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten hola mundo" />
             <Label
                 Text="Hello, World!"
                 Style="{StaticResource Headline}"
